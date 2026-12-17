@@ -9,7 +9,7 @@ marketing budget allocation.
 
 ## Interactive Tableau Dashboard
 
-[View Interactive Dashboard]((https://public.tableau.com/views/MobileGamingMarketingIntelligence/MarketingExecutiveOverview?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link))
+![View Interactive Dashboard]((https://public.tableau.com/views/MobileGamingMarketingIntelligence/MarketingExecutiveOverview?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link))
 
 ![Marketing Executive Overview](dashboards/marketing_executive_overview.png)
 
