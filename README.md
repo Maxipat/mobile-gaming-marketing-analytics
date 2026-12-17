@@ -102,8 +102,8 @@ not represent actual attribution integrations.
 
 ## Key Findings
 
-- Total advertising expenditure: 221406
-- Total attributed installations: 131006
+- Total advertising expenditure: $221 406
+- Total attributed installations: $131 006
 - Overall cost per install: $1.69
 - Day 7 player retention: 20%
 - Day 30 ROAS: 1.40x
