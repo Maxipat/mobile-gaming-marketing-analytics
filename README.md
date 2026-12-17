@@ -1,5 +1,3 @@
-# mobile-gaming-marketing-analytics
-
 # Mobile Gaming Marketing Intelligence
 
 ## User Acquisition, Campaign Performance & Growth Analytics
